@@ -29,12 +29,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/02-测试工程/03-自动化/01-Pytest/05-参数化测试.md",
+                "file": "Notes/99-计算机基础/00-README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "05-参数化测试"
+              "title": "00-README"
             }
           },
           {
@@ -72,7 +72,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -109,7 +111,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 247.5
+    "width": 346.5
   },
   "right": {
     "id": "aca590e19407f1bf",
@@ -187,13 +189,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes/02-测试工程/03-自动化/01-Pytest/05-参数化测试.md",
+                "file": "Notes/99-计算机基础/00-README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "05-参数化测试 的大纲"
+              "title": "大纲"
             }
           }
         ],
@@ -205,60 +207,60 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "bases:新建数据库": false
+      "bases:新建数据库": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "93ff75ab0eea3448",
   "lastOpenFiles": [
-    "Notes/02-测试工程/03-自动化/01-Pytest/03-夹具fixture.md",
-    "Notes/02-测试工程/03-自动化/01-Pytest/05-参数化测试.md",
-    "Notes/02-测试工程/AI和测试开发的思考.md",
+    "Notes/98-电脑维护/查找可执行文件.md",
+    "Notes/98-电脑维护/github,git,ssh.md",
+    "Notes/98-电脑维护/00-README.md",
     "Notes/02-测试工程/03-自动化/01-Pytest/02-标记mark.md",
     "Notes/02-测试工程/03-自动化/01-Pytest/01-pytest.ini配置文件.md",
-    "Notes/02-测试工程/02-CICD/04-Jenkins/02-流水线语法.md",
-    "Notes/02-测试工程/02-CICD/04-Jenkins/03-集成测试报告.md",
+    "Notes/02-测试工程/03-自动化/01-Pytest/00-README.md",
+    "Notes/02-测试工程/03-自动化/01-Pytest/05-conftest.py.md",
+    "Notes/02-测试工程/03-自动化/01-Pytest/04-夹具fixture.md",
+    "Notes/02-测试工程/03-自动化/01-Pytest/03-参数化测试.md",
+    "Notes/02-测试工程/02-CICD/04-Jenkins/00-README.md",
+    "Notes/02-测试工程/02-CICD/04-Jenkins/04-集成webhook或者轮询SCM.md",
     "Notes/02-测试工程/02-CICD/04-Jenkins/04-Fixture 深入学习.md",
-    "Notes/02-测试工程/03-自动化/01-Pytest/04-conftest.py.md",
+    "Notes/zimages/Pasted image 20261130183810.png",
+    "Notes/zimages/Pasted image 20261130183729.png",
+    "Notes/zimages/Pasted image 20261130183633.png",
+    "Notes/zimages/Pasted image 20261130182659.png",
+    "Notes/zimages/Pasted image 20261130182638.png",
+    "Notes/02-测试工程/02-CICD/04-Jenkins/03-集成测试报告.md",
+    "Notes/02-测试工程/02-CICD/04-Jenkins/02-流水线语法.md",
+    "Notes/02-测试工程/02-CICD/04-Jenkins/01-入门部署.md",
+    "Notes/02-测试工程/02-CICD/01-Docker/01-Docker安装配置.md",
+    "Notes/02-测试工程/02-CICD/01-Docker/00-README.md",
+    "Notes/99-计算机基础/00-操作系统/00-README.md",
+    "Notes/99-计算机基础/00-README.md",
+    "Notes/01-编程语言/01-Python/00-README.md",
+    "README.md",
+    "Notes/02-测试工程/AI和测试开发的思考.md",
     "Notes/zimages/Pasted image 20261123152618.png",
     "Notes/zimages/Pasted image 20261119174014.png",
     "Notes/zimages/Pasted image 20261119163920.png",
     "Notes/zimages/Pasted image 20261119144350.png",
     "Notes/zimages/Pasted image 20261116180500.png",
-    "Notes/zimages/Pasted image 20261116175228.png",
-    "Notes/02-测试工程/02-CICD/04-Jenkins/01-入门部署.md",
     "Notes/02-测试工程/01-测试设计/00-README.md",
-    "Notes/98-电脑维护/github,git,ssh.md",
     "Notes/02-测试工程/02-CICD/06-Harbor/00-README.md",
     "Notes/02-测试工程/02-CICD/06-Harbor/18-Harbor.md",
     "Notes/02-测试工程/02-CICD/06-Harbor",
-    "Notes/02-测试工程/02-CICD/01-Docker/00-README.md",
-    "Notes/02-测试工程/02-CICD/04-Jenkins/00-README.md",
-    "Notes/zimages/Pasted image 20261110175406.png",
     "Notes/02-测试工程/02-CICD/05-K8S/常用命令.md",
-    "Notes/02-测试工程/02-CICD/05-K8S/00-README.md",
     "Notes/02-测试工程/02-CICD/05-K8S",
     "Notes/02-测试工程/02-CICD/04-Jenkins",
-    "Notes/02-测试工程/02-CICD/03-Grafana/02-Provisioning自动化配置管理.md",
-    "Notes/02-测试工程/02-CICD/03-Grafana/01-Grafana入门.md",
-    "Notes/02-测试工程/02-CICD/03-Grafana/00-README.md",
     "Notes/02-测试工程/02-CICD/03-Grafana",
-    "Notes/02-测试工程/02-CICD/02-Prometheus/04-PromQL 核心语法与资源使用率计算.md",
-    "Notes/02-测试工程/02-CICD/02-Prometheus/03-部署cAdvisor容器资源监控.md",
-    "Notes/02-测试工程/02-CICD/02-Prometheus/02-部署node-exporter.md",
-    "Notes/02-测试工程/02-CICD/02-Prometheus/01-Prometheus入门.md",
-    "Notes/02-测试工程/02-CICD/02-Prometheus/00-README.md",
     "Notes/02-测试工程/02-CICD/02-Prometheus",
     "Notes/02-测试工程/02-CICD/01-Docker",
-    "Notes/zimages/mermaid-diagram.png",
-    "Notes/zimages/Pasted image 20261109195700.png",
-    "Notes/zimages/Pasted image 20261109160954.png",
     "未命名.base",
     "未命名 2.base",
     "未命名 3.base",

@@ -3,5 +3,6 @@
   "theme": "obsidian",
   "accentColor": "",
   "baseFontSize": 17,
-  "baseFontSizeAction": true
+  "baseFontSizeAction": true,
+  "showRibbon": true
 }
