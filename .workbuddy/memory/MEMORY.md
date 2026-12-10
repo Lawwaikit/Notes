@@ -13,6 +13,7 @@
 
 ## 用户偏好
 - **不喜欢 MkDocs Material 的布局/主题**，明确偏好 GitBook 的观感。后续若再谈"文档站"，默认走 GitBook，不要擅自迁 MkDocs。
+- **Markdown 排版偏好（Jenkins 课程笔记）**：标题不加粗、不带序号（`第X课`/`第X部分`/`一、`/`1.` 等一律去掉）；代码块必须标语言（`groovy`/`bash`/`dockerfile`/`text`）；列表项之间的空格空行删掉，保留列表末项与正文之间的空行；删除「本节实践任务 / 本节完成标准 / 下一课」等衔接段落。
 
 ## 环境限制（重要）
 - **无法从本沙箱 push 到 GitHub**：SSH 22 端口超时；HTTPS 443 能连但无凭据/无 TTY 无法鉴权。任何需要 push 的活，本地提交后交由用户在本机执行 `git push origin main`。

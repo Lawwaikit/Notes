@@ -25,6 +25,9 @@ Webhook 地址就是：
 http://192.168.1.100:8080/github-webhook/
 ```
 注意，Webhook URL **必须是 GitHub 服务器能够访问到的地址**。`localhost`、`127.0.0.1`、仅 WSL 内部可访问的 IP 都不能直接作为 GitHub 的回调地址。
+
+jenkins的流水线，需要
+
 ## github配置webhook url
 
 进入你的 GitHub 仓库，打开仓库的 Settings。左侧选择 `Webhooks` → `Add webhook`，填写以下配置。

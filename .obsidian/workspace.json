@@ -8,47 +8,33 @@
         "type": "tabs",
         "children": [
           {
-            "id": "37e02235da0578d2",
+            "id": "9c41496011557148",
             "type": "leaf",
             "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/02-测试工程/02-CICD/04-Jenkins/03-集成测试报告.md",
+                "file": "Notes/02-测试工程/02-CICD/04-Jenkins/07-CI 触发与分支管理(Multibranch Pipeline).md",
                 "mode": "source",
                 "source": false
               },
               "pinned": true,
               "icon": "lucide-file",
-              "title": "03-集成测试报告"
+              "title": "07-CI 触发与分支管理(Multibranch Pipeline)"
             }
           },
           {
-            "id": "93ff75ab0eea3448",
+            "id": "1d3aff47420b08b7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/99-计算机基础/00-README.md",
+                "file": "Notes/02-测试工程/02-CICD/04-Jenkins/06-构建环境工程化.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00-README"
-            }
-          },
-          {
-            "id": "d428bad36d473826",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Notes/02-测试工程/02-CICD/04-Jenkins/04-Fixture 深入学习.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "04-Fixture 深入学习"
+              "title": "06-构建环境工程化"
             }
           }
         ],
@@ -111,7 +97,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 346.5
+    "width": 314.07143783569336
   },
   "right": {
     "id": "aca590e19407f1bf",
@@ -189,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes/99-计算机基础/00-README.md",
+                "file": "Notes/02-测试工程/02-CICD/04-Jenkins/06-构建环境工程化.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -203,7 +189,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 238.5
+    "width": 318.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -217,51 +203,52 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "93ff75ab0eea3448",
+  "active": "1d3aff47420b08b7",
   "lastOpenFiles": [
-    "Notes/98-电脑维护/查找可执行文件.md",
-    "Notes/98-电脑维护/github,git,ssh.md",
-    "Notes/98-电脑维护/00-README.md",
-    "Notes/02-测试工程/03-自动化/01-Pytest/02-标记mark.md",
-    "Notes/02-测试工程/03-自动化/01-Pytest/01-pytest.ini配置文件.md",
-    "Notes/02-测试工程/03-自动化/01-Pytest/00-README.md",
-    "Notes/02-测试工程/03-自动化/01-Pytest/05-conftest.py.md",
-    "Notes/02-测试工程/03-自动化/01-Pytest/04-夹具fixture.md",
-    "Notes/02-测试工程/03-自动化/01-Pytest/03-参数化测试.md",
-    "Notes/02-测试工程/02-CICD/04-Jenkins/00-README.md",
+    "Notes/02-测试工程/02-CICD/04-Jenkins/05-Pipeline 工程化.md",
+    "Notes/02-测试工程/02-CICD/04-Jenkins/06-构建环境工程化.md",
     "Notes/02-测试工程/02-CICD/04-Jenkins/04-集成webhook或者轮询SCM.md",
-    "Notes/02-测试工程/02-CICD/04-Jenkins/04-Fixture 深入学习.md",
-    "Notes/zimages/Pasted image 20261130183810.png",
-    "Notes/zimages/Pasted image 20261130183729.png",
-    "Notes/zimages/Pasted image 20261130183633.png",
-    "Notes/zimages/Pasted image 20261130182659.png",
-    "Notes/zimages/Pasted image 20261130182638.png",
-    "Notes/02-测试工程/02-CICD/04-Jenkins/03-集成测试报告.md",
+    "Notes/02-测试工程/02-CICD/04-Jenkins/08-构建制品管理.md",
+    "Notes/02-测试工程/02-CICD/04-Jenkins/09-持续部署与发布.md",
+    "Notes/02-测试工程/02-CICD/04-Jenkins/07-CI 触发与分支管理(Multibranch Pipeline).md",
+    "Notes/99-计算机基础/03-算法刷题/算法总结/动态规划.md",
+    "Notes/02-测试工程/02-CICD/02-Prometheus/04-PromQL 核心语法与资源使用率计算.md",
+    "Notes/01-编程语言/02-go/未命名.canvas",
+    "Notes/01-编程语言/02-go/00-README.md",
+    "Notes/01-编程语言/02-go/01.基础语法.md",
+    "Notes/01-编程语言/02-go/未命名.md",
+    "Notes/01-编程语言/02-go/03.流程控制.md",
+    "Notes/00-README.md",
+    "Notes/99-计算机基础/03-算法刷题/2026.09 华为OD刷题笔记/00-README.md",
+    "未命名.base",
+    "Notes/zimages/mermaid-diagram.png",
+    "README.md",
+    "SUMMARY.md",
+    "Notes/01-编程语言/01-Python/常见内置数据结构.md",
+    "Notes/zimages/Pasted image 20261209175247.png",
+    "Notes/zimages/Pasted image 20261209175231.png",
+    "Notes/zimages/Pasted image 20261209175048.png",
+    "Notes/zimages/Pasted image 20261209174401.png",
+    "Notes/zimages/Pasted image 20261209174131.png",
+    "Notes/zimages/Pasted image 20261209174116.png",
+    "Notes/zimages/Pasted image 20261209174006.png",
+    "Notes/zimages/Pasted image 20261209173850.png",
+    "Notes/zimages/Pasted image 20261209173753.png",
+    "Notes/02-测试工程/03-自动化/01-Pytest/02-标记mark.md",
     "Notes/02-测试工程/02-CICD/04-Jenkins/02-流水线语法.md",
     "Notes/02-测试工程/02-CICD/04-Jenkins/01-入门部署.md",
+    "Notes/02-测试工程/02-CICD/04-Jenkins/00-README.md",
+    "Notes/02-测试工程/02-CICD/04-Jenkins/03-集成测试报告.md",
+    "Notes/02-测试工程/02-CICD/01-Docker/02-Docker命令.md",
     "Notes/02-测试工程/02-CICD/01-Docker/01-Docker安装配置.md",
-    "Notes/02-测试工程/02-CICD/01-Docker/00-README.md",
-    "Notes/99-计算机基础/00-操作系统/00-README.md",
-    "Notes/99-计算机基础/00-README.md",
-    "Notes/01-编程语言/01-Python/00-README.md",
-    "README.md",
-    "Notes/02-测试工程/AI和测试开发的思考.md",
-    "Notes/zimages/Pasted image 20261123152618.png",
-    "Notes/zimages/Pasted image 20261119174014.png",
-    "Notes/zimages/Pasted image 20261119163920.png",
-    "Notes/zimages/Pasted image 20261119144350.png",
-    "Notes/zimages/Pasted image 20261116180500.png",
-    "Notes/02-测试工程/01-测试设计/00-README.md",
-    "Notes/02-测试工程/02-CICD/06-Harbor/00-README.md",
-    "Notes/02-测试工程/02-CICD/06-Harbor/18-Harbor.md",
+    "Notes/02-测试工程/02-CICD/01-Docker/05-docker secret.md",
+    "Notes/02-测试工程/02-CICD/01-Docker/09-Docker 镜像Tag与版本管理.md",
     "Notes/02-测试工程/02-CICD/06-Harbor",
-    "Notes/02-测试工程/02-CICD/05-K8S/常用命令.md",
     "Notes/02-测试工程/02-CICD/05-K8S",
     "Notes/02-测试工程/02-CICD/04-Jenkins",
     "Notes/02-测试工程/02-CICD/03-Grafana",
     "Notes/02-测试工程/02-CICD/02-Prometheus",
     "Notes/02-测试工程/02-CICD/01-Docker",
-    "未命名.base",
     "未命名 2.base",
     "未命名 3.base",
     "未命名 4.base",

@@ -1,0 +1,9 @@
+views:
+  - type: table
+    name: 视图
+    filters:
+      and:
+        - file.inFolder("Notes/01-编程语言/02-go")
+        - '!file.basename.contains("README")'
+    order:
+      - file.name
